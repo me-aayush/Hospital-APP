@@ -2,7 +2,7 @@ package com.example.demo.Controller;
 
 import com.example.demo.Model.DOCTOR;
 import com.example.demo.Service.DoctorService;
-import org.aspectj.lang.annotation.RequiredTypes;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
