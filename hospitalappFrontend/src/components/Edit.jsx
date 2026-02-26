@@ -18,7 +18,7 @@ const Edit = () => {
 
   useEffect(() => {
     const fetchDoctor = async (id) => {
-      const response = await axios.get(`http://localhost:8080/doctor/${id}`);
+      const response = await axios.get(`http://hospital-app-production-c2e2.up.railway.app/doctor/${id}`);
       console.log(response.data);
       setForm(response.data);
     };

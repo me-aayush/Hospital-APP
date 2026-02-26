@@ -36,7 +36,7 @@ public class AppointmentService {
         }
 
         selectedDoctor.setCurrentAppointments(selectedDoctor.getCurrentAppointments() + 1);
-
+        doctorService.updating(selectedDoctor);
         return "Appointment BOOKED successfully with Id no. " + selectedDoctor.getId()
                 + " | Specialization: " + selectedDoctor.getSpecialization()
                 + " | Appointments: " + selectedDoctor.getCurrentAppointments()

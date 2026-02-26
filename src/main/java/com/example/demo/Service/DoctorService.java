@@ -25,4 +25,6 @@ public class DoctorService {
     public void delete(int id) {
         repo.deleteById(id);
     }
+
+    
 }
